@@ -1,99 +1,95 @@
 <!doctype html>
 <html lang="en">
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Set up Keybridge for Chrome</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      font:
-        16px/1.6 system-ui,
-        sans-serif;
-    }
-    body {
-      max-width: 660px;
-      margin: 0 auto;
-      padding: 3rem 1.25rem;
-    }
-    h1,
-    h2 {
-      line-height: 1.2;
-    }
-    h1 {
-      font-size: clamp(2rem, 7vw, 3rem);
-      margin: 0.25rem 0 1rem;
-    }
-    pre {
-      padding: 0.75rem 1rem;
-      border: 1px solid GrayText;
-      border-radius: 8px;
-      overflow: auto;
-    }
-    li {
-      margin-block: 0.6rem;
-    }
-    header {
-      margin-bottom: 2.5rem;
-    }
-    footer {
-      margin-top: 2.5rem;
-    }
-  </style>
-  <header>
-    <p>KEYBRIDGE · CHROME FOR MAC</p>
-    <h1>Connect Keybridge to Apple Passwords</h1>
-    <p>
-      Copy a username, password, or verification code from Chrome without
-      filling the page. Keybridge is independent and is not affiliated with
-      Apple.
-    </p>
-  </header>
-  <main>
-    <h2>One-time setup</h2>
-    <p>
-      You need Google Chrome, macOS 26 or later, and Apple Passwords configured.
-      This preview uses manual pairing and does not need Accessibility,
-      Automation, administrator access, or Xcode.
-    </p>
-    <ol>
-      <li>
-        Download <a href="keybridge-mac-setup.zip">Keybridge Mac Setup</a> and
-        open the ZIP.
-      </li>
-      <li>
-        Open Terminal. Type <code>sh </code> (with a trailing space), drag
-        <code>store-setup.sh</code> from the downloaded
-        <code>native</code> folder into Terminal, and press Return. Keep the
-        <code>native</code> and <code>store</code> folders together. You can
-        <a
-          href="https://github.com/kazimshah39/keybridge-setup/blob/main/keybridge-mac-setup/native/store-setup.sh"
-          >inspect the script first</a
-        >.
-      </li>
-      <li>
-        Reopen Keybridge in Chrome. Enter the six-digit code shown by macOS.
-        When Apple Passwords asks for approval to copy something, approve it in
-        the system prompt.
-      </li>
-    </ol>
-    <p>
-      The setup creates one connection file for your Chrome account. It does not
-      modify Apple Passwords, collect credentials, or install a program that
-      runs in the background.
-    </p>
-    <h2>Remove the connection</h2>
-    <p>
-      Repeat the Terminal step above, but add <code> --uninstall</code> to the
-      end of the command before pressing Return. Then remove Keybridge from
-      Chrome. Your saved passwords are not changed.
-    </p>
-    <h2>Need help?</h2>
-    <p>
-      <a href="https://github.com/kazimshah39/keybridge-setup/issues"
-        >Report a setup issue</a
-      >. Do not include passwords, verification codes, Apple Account details, or
-      real account names.
-    </p>
-  </main>
-  <footer><a href="privacy.html">Privacy policy</a></footer>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Set up Keybridge for Chrome</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font:
+          16px/1.6 system-ui,
+          sans-serif;
+      }
+      body {
+        max-width: 660px;
+        margin: 0 auto;
+        padding: 3rem 1.25rem;
+      }
+      h1,
+      h2 {
+        line-height: 1.2;
+      }
+      h1 {
+        font-size: clamp(2rem, 7vw, 3rem);
+        margin: 0.25rem 0 1rem;
+      }
+      li {
+        margin-block: 0.6rem;
+      }
+      header,
+      footer {
+        margin-block: 0 2.5rem;
+      }
+      footer {
+        margin-top: 2.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <p>KEYBRIDGE · CHROME FOR MAC</p>
+      <h1>Connect Keybridge to Apple Passwords</h1>
+      <p>
+        Copy a username, password, or verification code from Chrome without
+        filling the page. Keybridge is independent and is not affiliated with
+        Apple.
+      </p>
+    </header>
+    <main>
+      <h2>One-time setup</h2>
+      <p>
+        You need Google Chrome, macOS 26 or later, and Apple Passwords
+        configured. Keybridge uses manual pairing and does not need
+        Accessibility, Automation, administrator access, or Xcode.
+      </p>
+      <ol>
+        <li>
+          Download
+          <a href="keybridge-mac-setup-0.1.2.zip">Keybridge Mac Setup</a> and
+          open the ZIP. The app is signed with Developer ID and notarized by
+          Apple.
+        </li>
+        <li>
+          Open <strong>Keybridge Mac Setup</strong> and choose
+          <strong>Set Up</strong>.
+        </li>
+        <li>
+          Reopen Keybridge in Chrome. Enter the six-digit code shown by macOS.
+          When Apple Passwords asks for approval to copy something, approve it
+          in the system prompt.
+        </li>
+      </ol>
+      <p>
+        Setup creates one connection file for the current macOS user. It does
+        not modify Apple Passwords, collect credentials, or install a program
+        that runs in the background. You can close or delete the setup app after
+        it finishes.
+      </p>
+      <h2>Remove the connection</h2>
+      <p>
+        Open <strong>Keybridge Mac Setup</strong> and choose
+        <strong>Remove Connection</strong>. Then remove Keybridge from Chrome.
+        Your saved passwords are not changed.
+      </p>
+      <h2>Need help?</h2>
+      <p>
+        <a href="https://github.com/kazimshah39/keybridge-setup/issues"
+          >Report a setup issue</a
+        >. Do not include passwords, verification codes, Apple Account details,
+        or real account names.
+      </p>
+    </main>
+    <footer><a href="privacy.html">Privacy policy</a></footer>
+  </body>
 </html>
