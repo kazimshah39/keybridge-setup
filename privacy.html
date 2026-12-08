@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Keybridge Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; font: 16px/1.6 system-ui, sans-serif; }
+    body { max-width: 660px; margin: 0 auto; padding: 3rem 1.25rem; }
+    h1, h2 { line-height: 1.2; }
+  </style>
+  <main>
+    <h1>Keybridge Privacy Policy</h1>
+    <p>This policy covers the Keybridge Chrome Web Store extension and its one-time Mac setup.</p>
+    <h2>What is handled locally</h2>
+    <ul>
+      <li>Keybridge uses the current website URL when you open the popup, or the website you choose to look up, to find matching accounts. It does not record browsing history or watch where you navigate.</li>
+      <li>Matching account identifiers are shown in the popup. The extension handles the six-digit pairing code you enter and only asks for a password or verification code when you choose to copy it. macOS can require approval.</li>
+      <li>Account results and credential values are held in memory. Current-site passwords may be reused within the connected session; verification codes may be reused until expiry. Keybridge does not save a persistent credential list, passwords, verification codes, or search history. It stores preferences in Chrome extension storage.</li>
+      <li>Copied values are put on your system clipboard. macOS, clipboard managers, or other apps may keep or sync clipboard contents. Keybridge does not manage or clear your clipboard history.</li>
+    </ul>
+    <h2>Mac setup and Apple Passwords</h2>
+    <p>The setup creates one user-local Chrome native messaging registration for the Keybridge Store ID. Chrome uses that registration to communicate with the existing Apple Passwords helper on your Mac. Setup does not edit Apple’s files or read passwords. Apple controls Apple Passwords, macOS approval and iCloud synchronization.</p>
+    <h2>No Keybridge servers, analytics or advertising</h2>
+    <p>Keybridge does not transmit passwords, verification codes, account identifiers or website lookups to the publisher, sell user data, use it for advertising, or transfer it for unrelated purposes. The production Store build does not collect diagnostic logs. The setup and privacy site is hosted by GitHub; GitHub’s own terms and privacy policy apply to visits and support issues.</p>
+    <h2>Remove data and contact us</h2>
+    <p>Removing the extension removes its Chrome-managed settings. <a href="./">Use the setup instructions</a> to remove the registration. Neither action deletes credentials stored by Apple Passwords or clears your system clipboard history.</p>
+    <p>Send privacy questions through <a href="https://github.com/kazimshah39/keybridge-setup/issues">Keybridge support</a>. Never include credentials or private account details in an issue.</p>
+  </main>
